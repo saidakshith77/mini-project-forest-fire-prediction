@@ -1,0 +1,1 @@
+# mini-project-forest-fire-prediction
